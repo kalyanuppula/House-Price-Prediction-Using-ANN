@@ -115,18 +115,9 @@ The project includes the following visualizations:
 
 ```text
 ANN-House-Price-Prediction/
-│
 ├── House_Price_Prediction.ipynb
 ├── README.md
 ├── requirements.txt
-│
-├── images/
-│   ├── correlation_heatmap.png
-│   ├── loss_curve.png
-│   ├── actual_vs_predicted.png
-│   └── residual_plot.png
-│
-└── saved_model/
 ```
 
 ## 🚀 Learning Outcomes
